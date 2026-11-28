@@ -10,7 +10,7 @@ Cairo, Egypt · [muhamedsamer286@gmail.com](mailto:muhamedsamer286@gmail.com) ·
 
 I am a software engineer with more than two years of experience in enterprise systems, working across testing, requirements analysis, and delivery. I am now focused on Java backend development, specifically REST API design, data persistence with JPA, and layered application architecture.
 
-My background in quality engineering shapes how I build software. I design for testability, define clear API contracts, and think about failure cases from the start. I use AI-assisted tools such as Claude Code and Codex for analysis, test generation, and debugging, and I review all generated output before it is used.
+My background in quality engineering shapes how I build software. I design for testability, define clear API contracts, and think about failure cases from the start.
 
 I am open to roles as a **Java Backend Developer**, **Spring Boot Developer**, or **Java QA Automation Engineer**.
 
