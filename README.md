@@ -1,96 +1,61 @@
 # Mohamed Samer Abdalla
 
-**Software Engineer | Java & Spring Boot | Quality Engineering**
+Software engineer in Cairo. Java and Spring Boot on the backend, with a few years of testing behind it.
 
-Cairo, Egypt · [muhamedsamer286@gmail.com](mailto:muhamedsamer286@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-samer)
+[muhamedsamer286@gmail.com](mailto:muhamedsamer286@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-samer)
 
----
+I've spent a little over two years on enterprise systems, mostly testing them: functional and regression runs, role and permission checks, JMeter load tests, and a fair amount of requirements work. These days I write the backend side too: REST APIs, JPA, layered Spring apps. Testing taught me to think about the failure cases and the API contract before the happy path, and I still work that way.
 
-## About
-
-I am a software engineer with more than two years of experience in enterprise systems, working across testing, requirements analysis, and delivery. I am now focused on Java backend development, specifically REST API design, data persistence with JPA, and layered application architecture.
-
-My background in quality engineering shapes how I build software. I design for testability, define clear API contracts, and think about failure cases from the start.
-
-I am open to roles as a **Java Backend Developer**, **Spring Boot Developer**, or **Java QA Automation Engineer**.
-
----
-
-## Technical Skills
-
-| Area | Skills |
-|------|--------|
-| Languages | Java, SQL |
-| Frameworks | Spring Boot 3, Spring Framework 6, Spring MVC, Spring Data JPA, Hibernate ORM, Spring Security, Thymeleaf |
-| Databases | MySQL |
-| APIs | RESTful API design, Postman |
-| Testing | Selenium WebDriver, TestNG, Page Object Model, Apache JMeter |
-| Tools | Apache Maven, Git, GitHub, Jira, Azure DevOps, Zephyr Scale, Docker (fundamentals) |
-| AI-assisted engineering | Claude Code, Codex, prompt engineering for development and QA workflows |
-| Practices | Object-oriented design, SOLID principles, Agile delivery, requirements analysis |
-
----
+I'm looking for a Java backend, Spring Boot, or Java QA automation role.
 
 ## Projects
 
-### Employee Information System
-A Spring Boot REST API for managing employee records, with full create, read, update, and delete operations.
+**[TestLoom](https://github.com/MohSamer682/TestLoom)**. Turns a requirements document into test conditions, manual test cases, a test plan and a Selenium or Cypress project. An LLM drafts; ISTQB rules written in plain Java check the draft, and coverage is counted from stored links rather than estimated. In progress: it runs end to end against a stand-in model, not yet against a real provider.
+Spring Boot, Java 21, PostgreSQL, React, TypeScript.
 
-- Layered architecture: controller, service, and repository
-- Persistence with Spring Data JPA and Hibernate on MySQL
-- REST endpoints following standard HTTP methods and status codes
+**[TalentLens](https://github.com/MohSamer682/TalentLens)**. Resume screening and hiring pipeline. A worker scores resumes against weighted criteria through any OpenAI-compatible model, and the team takes the shortlist through interviews, offer approval and joining, with permissions per role.
+Spring Boot, PostgreSQL, MinIO, React, TypeScript, Docker.
 
-**Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, MySQL
+**[Corridor](https://github.com/MohSamer682/Corridor)**. A virtual office for remote teams: buildings, floors, rooms, and seeing who's around. Early stage; the skeleton and architecture decisions are in, the features aren't yet.
+Spring Boot 4, Spring Modulith, PostgreSQL, React.
 
-### AI-Powered Resume Screener
-A Spring Boot service that ranks candidate resumes against a job description using an LLM.
+**[Employee CRUD](https://github.com/MohSamer682/Employee-CRUD-Springboot)**. A small REST API over a MySQL employee table, written to practise controller, service and DAO layering with JPA.
 
-- Extracts text from uploaded PDF resumes
-- Scores each candidate with structured LLM output and validates the result
-- Returns a ranked shortlist with a justification for each score
+**Test Generator**. A Java app that builds tests from a bank of instructor questions.
 
-**Stack:** Java, Spring Boot, LLM API
+**Active Accident Prevention**, graduation project, grade A+. Lane-departure warning and traffic-sign detection on an Arduino Uno with a HuskyLens AI camera and sensors.
 
-### Test Generator
-A Java application that generates tests from instructor-provided questions, applying object-oriented design to question management, test generation, and output.
+## Skills
 
-**Stack:** Java
-
-### Active Accident Prevention (Graduation Project, Grade A+)
-A vehicle-safety prototype combining lane-departure warning and traffic-sign detection using a HuskyLens AI camera, sensors, and driver alerts.
-
-**Stack:** Arduino Uno, HuskyLens AI camera, machine learning
-
----
+| | |
+|---|---|
+| Languages | Java, SQL |
+| Backend | Spring Boot 3, Spring MVC, Spring Data JPA, Hibernate, Spring Security, Thymeleaf |
+| Databases | MySQL, PostgreSQL |
+| Testing | Selenium WebDriver, TestNG, Page Object Model, JMeter, Postman |
+| Tools | Maven, Git, Docker (basics), Jira, Azure DevOps, Zephyr Scale |
+| Also | Claude Code and Codex for development and QA work, OOP and SOLID, Agile, requirements analysis |
 
 ## Experience
 
-**Software Test Engineer**, Madkour Technology · Oct 2025 – Present
-- Test an internal enterprise platform, covering feature validation, role-based access, regression, and defect retesting
-- Run performance tests with Apache JMeter and report bottlenecks
-- Build AI-assisted QA workflows that produce test plans, test cases, and reports, reviewed before use
-- Perform business analysis, including gap analysis and user stories, for an internal LMS
+**Software Test Engineer**, Madkour Technology · Oct 2025 to now
+- Test an internal enterprise platform: features, role-based access, regression, defect retests.
+- Performance tests in JMeter, with reports on where it slows down.
+- Built AI-assisted QA workflows for test plans, cases and reports; everything they produce is reviewed before use.
+- Business analysis for an internal LMS: gap analysis and user stories.
 
-**System Engineer**, Paragon Developments · Mar 2024 – Sep 2025
-- Redesigned Zoho CRM workflows to align with business requirements
-- Tested enterprise platforms including Procore, Autodesk Docs, Odoo HR, and an internal OKR portal
+**System Engineer**, Paragon Developments · Mar 2024 to Sep 2025
+- Reworked Zoho CRM workflows to match how the business actually ran.
+- Tested Procore, Autodesk Docs, Odoo HR and an internal OKR portal.
 
-**Software Engineering Intern**, Administrative Capital for Urban Development (ACUD) · Aug 2023 – Jan 2024
-- Tested the ACUD ERP system and maintained test cases in Redmine
-- Took part in CRM integration testing, mobile testing, and requirements workshops
+**Software Engineering Intern**, Administrative Capital for Urban Development (ACUD) · Aug 2023 to Jan 2024
+- Tested the ACUD ERP and kept its test cases in Redmine.
+- CRM integration testing, mobile testing, requirements workshops.
 
----
+## Education
 
-## Education and Training
-
-- **B.Sc. Software Engineering**, Arab Academy for Science, Technology and Maritime Transport (2019 – 2023)
-- **IBM Java Developer Professional Certificate**, Coursera (in progress)
-- **Java Spring Boot 3 and Spring 6**, Udemy (completed)
-- **Software Testing Bootcamp**, Nezam Academy
-- **Performance Testing with Apache JMeter**, SWQ Academy
-
----
-
-## Contact
-
-The best way to reach me is by email at [muhamedsamer286@gmail.com](mailto:muhamedsamer286@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/mohamed-samer).
+- B.Sc. Software Engineering, Arab Academy for Science, Technology and Maritime Transport, 2019 to 2023
+- IBM Java Developer Professional Certificate, Coursera (in progress)
+- Java Spring Boot 3 and Spring 6, Udemy
+- Software Testing Bootcamp, Nezam Academy
+- Performance Testing with Apache JMeter, SWQ Academy
