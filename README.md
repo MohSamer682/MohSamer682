@@ -1,6 +1,8 @@
 # Mohamed Samer Abdalla
 
-Software engineer in Cairo. Java and Spring Boot on the backend, with a few years of testing behind it.
+**I build Java backends with a tester's habits.**
+
+Software engineer in Cairo, working with Java and Spring Boot.
 
 [muhamedsamer286@gmail.com](mailto:muhamedsamer286@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-samer)
 
@@ -10,20 +12,26 @@ I'm looking for a Java backend, Spring Boot, or Java QA automation role.
 
 ## Projects
 
-**[TestLoom](https://github.com/MohSamer682/TestLoom)**. Turns a requirements document into test conditions, manual test cases, a test plan and a Selenium or Cypress project. An LLM drafts; ISTQB rules written in plain Java check the draft, and coverage is counted from stored links rather than estimated. In progress: it runs end to end against a stand-in model, not yet against a real provider.
+**[TestLoom](https://github.com/MohSamer682/TestLoom)**<br>
+Turns a requirements document into test conditions, manual test cases, a test plan and a Selenium or Cypress project. An LLM drafts; ISTQB rules written in plain Java check the draft, and coverage is counted from stored links rather than estimated. In progress: the full flow runs against a stand-in model, not yet against a real provider.
 Spring Boot, Java 21, PostgreSQL, React, TypeScript.
 
-**[TalentLens](https://github.com/MohSamer682/TalentLens)**. Resume screening and hiring pipeline. A worker scores resumes against weighted criteria through any OpenAI-compatible model, and the team takes the shortlist through interviews, offer approval and joining, with permissions per role.
+**[TalentLens](https://github.com/MohSamer682/TalentLens)**<br>
+Resume screening and hiring pipeline. A worker scores resumes against weighted criteria through any OpenAI-compatible model, and the team takes the shortlist through interviews, offer approval and joining, with permissions per role.
 Spring Boot, PostgreSQL, MinIO, React, TypeScript, Docker.
 
-**[Corridor](https://github.com/MohSamer682/Corridor)**. A virtual office for remote teams: buildings, floors, rooms, and seeing who's around. Early stage; the skeleton and architecture decisions are in, the features aren't yet.
-Spring Boot 4, Spring Modulith, PostgreSQL, React.
+**[Corridor](https://github.com/MohSamer682/Corridor)**<br>
+A virtual office for remote teams: buildings, floors, rooms, and seeing who's around. In progress: the foundation is on `main`, and the features are in open pull requests.
+Spring Boot 4, Spring Modulith, PostgreSQL, React, WebRTC.
 
-**[Employee CRUD](https://github.com/MohSamer682/Employee-CRUD-Springboot)**. A small REST API over a MySQL employee table, written to practise controller, service and DAO layering with JPA.
+**[Employee CRUD](https://github.com/MohSamer682/Employee-CRUD-Springboot)**<br>
+A small REST API over a MySQL employee table, written to practise controller, service and DAO layering with JPA.
 
-**Test Generator**. A Java app that builds tests from a bank of instructor questions.
+**Test Generator**<br>
+A Java app that builds tests from a bank of instructor questions.
 
-**Active Accident Prevention**, graduation project, grade A+. Lane-departure warning and traffic-sign detection on an Arduino Uno with a HuskyLens AI camera and sensors.
+**Active Accident Prevention** (graduation project, grade A+)<br>
+Lane-departure warning and traffic-sign detection on an Arduino Uno with a HuskyLens AI camera and sensors.
 
 ## Skills
 
